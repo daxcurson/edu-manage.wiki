@@ -1,11 +1,11 @@
-# Bienvenido a la wiki de Edu-Manage!
+= Bienvenido a la wiki de Edu-Manage! =
 
 Edu-Manage es un sistema completo para administrar un instituto de enseñanza de idiomas. Sus principales características son:
 
-- Administración de cursos, recepción de inscripciones, asignación de profesores a cursos.
-- Administración del horario de cursos, manejo de cancelaciones y ausencias de estudiantes y profesores.
-- Administración de cuotas de estudiantes, recepción de pagos y facturación.
-- Cálculo de honorarios de profesores, generación de informes de costos.
-- Manejo de horario de profesores, seguimiento del contenido de las clases, y mucho, mucho más!!
+* Administración de cursos, recepción de inscripciones, asignación de profesores a cursos.
+* Administración del horario de cursos, manejo de cancelaciones y ausencias de estudiantes y profesores.
+* Administración de cuotas de estudiantes, recepción de pagos y facturación.
+* Cálculo de honorarios de profesores, generación de informes de costos.
+* Manejo de horario de profesores, seguimiento del contenido de las clases, y mucho, mucho más!!
 
 Para una lista completa de las características, haga click [[Lista de casos de uso de Edu-Manage|aquí]].
