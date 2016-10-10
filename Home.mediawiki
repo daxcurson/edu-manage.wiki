@@ -6,6 +6,18 @@ Edu-Manage es un sistema completo para administrar un instituto de enseñanza de
 * Administración del horario de cursos, manejo de cancelaciones y ausencias de estudiantes y profesores.
 * Administración de cuotas de estudiantes, recepción de pagos y facturación.
 * Cálculo de honorarios de profesores, generación de informes de costos.
-* Manejo de horario de profesores, seguimiento del contenido de las clases, y mucho, mucho más!!
+* Selección automática de profesores que puedan dar un curso de acuerdo al idioma que enseñan, nivel y disponibilidad horaria.
+* Manejo de horario de profesores, seguimiento del contenido de las clases
+* Profesores con salario fijo, y con honorarios variables, y mucho, mucho más!!
 
 Para una lista completa de las características, haga click [[Lista de casos de uso de Edu-Manage|aquí]].
+
+Actualmente el sistema Edu-Manage se encuentra en desarrollo. Existe una versión actual en lenguaje PHP, y se está trabajando en su migración a lenguaje Java y su posterior liberación como software libre.
+
+== Por qué Edu-Manage? ==
+
+Qué características diferencian a Edu-Manage de otros productos en el mercado?
+
+* Flexibilidad. En el corazón del sistema está la flexibilidad para manejar múltiples tipos de curso (individual, grupal, dual), tanto para individuos como para empresas. 
+* Multi-moneda. Se pueden configurar varias monedas para recibir pagos, calcular honorarios y generar informes.
+* Toma de decisiones. El sistema permite generar automáticamente una lista de profesores que pueden hacerse cargo de un curso, a partir del horario configurado y el horario que los mismos profesores hayan determinado.
