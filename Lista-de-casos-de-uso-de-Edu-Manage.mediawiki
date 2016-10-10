@@ -1,0 +1,49 @@
+= Lista de casos de uso de Edu-Manage =
+
+A continuación se presenta un listado completo de características del sistema, y si están actualmente disponibles.
+
+== Administración de cursos ==
+{|
+!|Función
+!Disponibilidad
+|-
+|[[ Recibir inscripciones de nuevos estudiantes ]]
+| Sí
+|-
+|[[ Recibir inscripciones de estudiantes existentes ]]
+| Sí
+|-
+| [[ Crear cursos ]]
+| Sí
+|-
+| [[ Asignar distintas modalidades de cursada y precios a cursos ]]
+|
+|-
+| [[ Asignar profesores a cursos ]]
+|
+|-
+| [[ Cargar horario de cursada de un curso ]]
+|
+|}
+
+== Manejo de cancelaciones y ausencias de profesores y estudiantes ==
+
+{|
+!|Función
+!Disponibilidad
+|-
+| [[ Cancelar una clase con anticipación por parte de un profesor ]]
+| 
+|-
+| [[ Cancelar una clase con anticipación por parte de un estudiante, en un curso individual ]]
+|
+|- 
+| [[ Ingresar ausencia de estudiante en un curso grupal ]]
+|
+|-
+| [[ Programar recuperación de clases canceladas ]]
+|
+|-
+| [[ Cancelación de clases por feriados ]]
+|
+|}
