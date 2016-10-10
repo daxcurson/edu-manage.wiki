@@ -8,4 +8,4 @@ Edu-Manage es un sistema completo para administrar un instituto de enseñanza de
 - Cálculo de honorarios de profesores, generación de informes de costos.
 - Manejo de horario de profesores, seguimiento del contenido de las clases, y mucho, mucho más!!
 
-Para una lista completa de las características, haga click [[aquí|Lista de casos de uso de Edu-Manage]].
+Para una lista completa de las características, haga click [[Lista de casos de uso de Edu-Manage|aquí]].
