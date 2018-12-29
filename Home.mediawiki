@@ -21,3 +21,5 @@ Qué características diferencian a Edu-Manage de otros productos en el mercado?
 * Flexibilidad. En el corazón del sistema está la flexibilidad para manejar múltiples tipos de curso (individual, grupal, dual), tanto para individuos como para empresas. 
 * Multi-moneda. Se pueden configurar varias monedas para recibir pagos, calcular honorarios y generar informes.
 * Toma de decisiones. El sistema permite generar automáticamente una lista de profesores que pueden hacerse cargo de un curso, a partir del horario configurado y el horario que los mismos profesores hayan determinado.
+* Facturación fiscal con AFIP. Permite generar facturas electrónicas mediante los sistemas AFIP.
+* Impresión de facturas en PDF y Recibos.
